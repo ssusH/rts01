@@ -1,0 +1,74 @@
+{
+	"Spawn_point": [
+		{
+			"x": 104,
+			"y": -384
+		},
+		{
+			"x": 632,
+			"y": -360
+		}
+	],
+	"Target_point": [
+		{
+			"x": 263,
+			"y": -19
+		}
+	],
+	"level_id": "001",
+	"mapdata_path": "res://Resources/JsonData/Level/001.json",
+	"waves": [
+		{
+			"spawn_groups": [
+				{
+					"Count": 20.0,
+					"Delay": 0.30000000000291,
+					"EnemyType": "001",
+					"target": 0
+				}
+			],
+			"start_delay": 1.0,
+			"start_position": 0,
+			"wave_number": 1
+		},
+		{
+			"spawn_groups": [
+				{
+					"Count": 10.0,
+					"Delay": 0.5,
+					"EnemyType": "002",
+					"target": 0
+				}
+			],
+			"start_delay": 3.0,
+			"start_position": 1,
+			"wave_number": 2
+		},
+		{
+			"spawn_groups": [
+				{
+					"Count": 30.0,
+					"Delay": 0.19999999999709,
+					"EnemyType": "003",
+					"target": 0
+				}
+			],
+			"start_delay": 5.0,
+			"start_position": 0,
+			"wave_number": 3
+		},
+		{
+			"spawn_groups": [
+				{
+					"Count": 60.0,
+					"Delay": 0.1,
+					"EnemyType": "001",
+					"target": 0
+				}
+			],
+			"start_delay": 1.0,
+			"start_position": 0,
+			"wave_number": 3
+		}
+	]
+}

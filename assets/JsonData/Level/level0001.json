@@ -1,0 +1,7 @@
+{
+	"level_id": "001",
+	"mapdata_path": "res://Resources/JsonData/Level/001.json",
+	"Spawn_point": [],
+	"Target_point": [],
+	"waves":[],
+}

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cb7drquhnpfai"]
+
+[ext_resource type="Script" uid="uid://dtug3d65pmn8t" path="res://scripts/PathfindingSystem/PathfindingTestScene.gd" id="1_script"]
+
+[node name="PathfindingTest" type="Node2D" unique_id=560467968]
+script = ExtResource("1_script")

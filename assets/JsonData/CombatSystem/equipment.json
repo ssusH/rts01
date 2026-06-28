@@ -1,0 +1,145 @@
+[
+	{
+		"id": "training_saber",
+		"name": "练锋短刀",
+		"slot": "weapon",
+		"category": "刀剑",
+		"tier": 1.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_damage": 4.0
+		},
+		"multiplier_modifiers": {
+
+		}
+	},
+	{
+		"id": "falcon_bow",
+		"name": "隼羽弓",
+		"slot": "weapon",
+		"category": "弓弩",
+		"tier": 2.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_range": 18.0
+		},
+		"multiplier_modifiers": {
+			"attack_damage": 1.12
+		}
+	},
+	{
+		"id": "stonebreaker_maul",
+		"name": "裂石战锤",
+		"slot": "weapon",
+		"category": "钝器",
+		"tier": 3.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_damage": 16.0
+		},
+		"multiplier_modifiers": {
+			"attack_speed": 0.92
+		}
+	},
+	{
+		"id": "stormcaller_halberd",
+		"name": "唤雷长戟",
+		"slot": "weapon",
+		"category": "长柄",
+		"tier": 4.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_damage": 24.0,
+			"attack_range": 28.0
+		},
+		"multiplier_modifiers": {
+			"attack_damage": 1.18
+		}
+	},
+	{
+		"id": "guard_leather",
+		"name": "守卫皮甲",
+		"slot": "armor",
+		"category": "轻甲",
+		"tier": 1.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"health": 24.0
+		},
+		"multiplier_modifiers": {
+
+		}
+	},
+	{
+		"id": "vanguard_plate",
+		"name": "先锋板甲",
+		"slot": "armor",
+		"category": "重甲",
+		"tier": 2.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"health": 60.0
+		},
+		"multiplier_modifiers": {
+			"attack_damage": 1.04
+		}
+	},
+	{
+		"id": "ancient_guard",
+		"name": "古卫护心甲",
+		"slot": "armor",
+		"category": "护甲",
+		"tier": 4.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"health": 120.0
+		},
+		"multiplier_modifiers": {
+			"attack_damage": 1.08
+		}
+	},
+	{
+		"id": "copper_ring",
+		"name": "赤铜指环",
+		"slot": "jewelry",
+		"category": "戒指",
+		"tier": 1.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_damage": 2.0,
+			"health": 12.0
+		},
+		"multiplier_modifiers": {
+
+		}
+	},
+	{
+		"id": "jade_amulet",
+		"name": "青玉护符",
+		"slot": "jewelry",
+		"category": "护符",
+		"tier": 2.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"health": 35.0
+		},
+		"multiplier_modifiers": {
+			"attack_speed": 1.06
+		}
+	},
+	{
+		"id": "phoenix_seal",
+		"name": "凤纹印玺",
+		"slot": "jewelry",
+		"category": "印玺",
+		"tier": 3.0,
+		"drop_enabled": true,
+		"flat_modifiers": {
+			"attack_damage": 10.0,
+			"health": 48.0
+		},
+		"multiplier_modifiers": {
+			"attack_speed": 1.08
+		}
+	}
+]

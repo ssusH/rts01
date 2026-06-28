@@ -1,0 +1,96 @@
+[
+	{
+		"id": "scout",
+		"name": "妖怪喽啰",
+		"monster_type": "minion",
+		"radius": 6.0,
+		"speed": 116.0,
+		"color": "#40D959",
+		"health": 100.0,
+		"attack_range": 11.0,
+		"attack_damage": 1.0,
+		"attack_speed": 0.9,
+		"can_destroy_obstacles": false,
+		"obstacle_damage": 0.0,
+		"target_types": [
+			"hero",
+			"core"
+		],
+		"can_fly": false,
+		"experience": 1.0,
+		"ai_state_machine": "basic_combat",
+		"ai_state_machine_path": "",
+		"ai_detection_range": 260.0
+	},
+	{
+		"id": "bruiser",
+		"name": "夜叉",
+		"monster_type": "minion",
+		"radius": 13.0,
+		"speed": 98.0,
+		"color": "#F2C72E",
+		"health": 300.0,
+		"attack_range": 18.0,
+		"attack_damage": 1.0,
+		"attack_speed": 0.65,
+		"can_destroy_obstacles": true,
+		"obstacle_damage": 9.0,
+		"target_types": [
+			"hero",
+			"core"
+		],
+		"can_fly": false,
+		"experience": 3.0,
+		"ai_state_machine": "basic_combat",
+		"ai_state_machine_path": "",
+		"ai_detection_range": 260.0
+	},
+	{
+		"id": "crusher",
+		"name": "牛头",
+		"monster_type": "elite",
+		"radius": 22.0,
+		"speed": 70.0,
+		"color": "7b4600",
+		"health": 5000.0,
+		"attack_range": 30.0,
+		"attack_damage": 1.0,
+		"attack_speed": 0.45,
+		"can_destroy_obstacles": true,
+		"obstacle_damage": 22.0,
+		"target_types": [
+			"hero",
+			"core"
+		],
+		"can_fly": false,
+		"experience": 5.0,
+		"ai_state_machine": "basic_combat",
+		"ai_state_machine_path": "",
+		"ai_detection_range": 5000.0,
+		"skill_ids": [
+			"earth_breaker"
+		]
+	},
+	{
+		"id": "sky_raider",
+		"name": "天袭者",
+		"monster_type": "minion",
+		"radius": 9.0,
+		"speed": 145.0,
+		"color": "#5CCBFF",
+		"health": 1000.0,
+		"attack_range": 14.0,
+		"attack_damage": 1.5,
+		"attack_speed": 0.9,
+		"can_destroy_obstacles": false,
+		"obstacle_damage": 0.0,
+		"target_types": [
+			"core"
+		],
+		"can_fly": true,
+		"experience": 2.0,
+		"ai_state_machine": "basic_combat",
+		"ai_state_machine_path": "",
+		"ai_detection_range": 260.0
+	}
+]

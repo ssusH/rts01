@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ccr0fqh18qgxk"
+path="res://.godot/imported/gpu_clear_agent_grid.glsl-efed113027d24c8a91c5f5618de29634.res"
+
+[deps]
+
+source_file="res://scripts/PathfindingSystem/shaders/gpu_clear_agent_grid.glsl"
+dest_files=["res://.godot/imported/gpu_clear_agent_grid.glsl-efed113027d24c8a91c5f5618de29634.res"]
+
+[params]
+

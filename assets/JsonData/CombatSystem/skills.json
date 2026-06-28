@@ -1,0 +1,846 @@
+[
+	{
+		"id": "shield_sweep",
+		"name": "盾击横扫",
+		"description": "自动锁定最近的敌人，向目标方向进行一次矩形范围攻击。",
+		"kind": 0.0,
+		"category": "basic",
+		"cast_mode": "targeted",
+		"damage": 18.0,
+		"cast_range": 145.0,
+		"attack_speed": 1.4,
+		"behavior_nodes": [
+			{
+				"duration": 0.0,
+				"condition": {
+					"op": "always"
+				},
+				"success_actions": [
+					{
+						"name": "select_nearest_enemy",
+						"params": {
+							"range": 145.0
+						}
+					}
+				],
+				"failure_actions": []
+			},
+			{
+				"duration": 0.0,
+				"condition": {
+					"op": "always"
+				},
+				"success_actions": [
+					{
+						"name": "damage_rectangle",
+						"params": {
+							"length": 145.0,
+							"width": 76.0,
+							"damage": 18.0
+						}
+					}
+				],
+				"failure_actions": []
+			},
+			{
+				"duration": 0.0,
+				"condition": {
+					"op": "always"
+				},
+				"success_actions": [
+					{
+						"name": "damage_circle",
+						"params": {
+							"center": "cast",
+							"radius": 100.0,
+							"damage": 100.0
+						}
+					}
+				],
+				"failure_actions": []
+			},
+			{
+				"duration": 0.0,
+				"condition": {
+					"op": "always"
+				},
+				"success_actions": [
+					{
+						"name": "damage_circle",
+						"params": {
+							"center": "cast",
+							"radius": 100.0,
+							"damage": 100.0
+						}
+					}
+				],
+				"failure_actions": []
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "iron_tempest",
+		"name": "钢铁风暴",
+		"description": "在指定位置造成一次圆形范围伤害。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 8.0,
+		"damage": 160.0,
+		"cast_range": 125.0,
+		"radius": 135.0,
+		"behavior_nodes": [
+			{
+				"type": "damage_circle",
+				"center": "cast",
+				"radius": 135.0,
+				"damage": 160.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%，增加额外技能效果",
+				"damage_multiplier": 1.25,
+				"additional_behavior_nodes": [
+					{
+						"type": "damage_circle",
+						"center": "cast",
+						"radius": 87.75,
+						"damage": 88.0
+					}
+				]
+			}
+		],
+		"energy_cost": 25.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "molten_bulwark",
+		"name": "熔火壁垒",
+		"description": "在指定位置创建一片持续造成伤害的地面区域。",
+		"kind": 2.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 17.0,
+		"damage_per_second": 42.0,
+		"cast_range": 155.0,
+		"radius": 145.0,
+		"duration": 5.5,
+		"behavior_nodes": [
+			{
+				"type": "ground_damage_zone",
+				"center": "cast",
+				"radius": 145.0,
+				"damage_per_second": 42.0,
+				"duration": 5.5
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"energy_cost": 45.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "rapid_volley",
+		"name": "疾风连射",
+		"description": "立即释放，5秒内使自身攻击速度提高100%。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "direct",
+		"cooldown": 16.0,
+		"behavior_nodes": [
+			{
+				"type": "temporary_stat_modifier",
+				"modifiers": {
+					"attack_speed_multiplier": 2.0
+				},
+				"duration": 5.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "攻速增幅额外提高25%",
+				"additional_behavior_nodes": [
+					{
+						"type": "temporary_stat_modifier",
+						"modifiers": {
+							"attack_speed_multiplier": 1.25
+						},
+						"duration": 5.0
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "攻速增幅额外提高25%，冷却缩短15%",
+				"cooldown_multiplier": 0.85,
+				"additional_behavior_nodes": [
+					{
+						"type": "temporary_stat_modifier",
+						"modifiers": {
+							"attack_speed_multiplier": 1.25
+						},
+						"duration": 5.0
+					}
+				]
+			}
+		],
+		"energy_cost": 35.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "burning_guard",
+		"name": "燃烧守卫",
+		"description": "每秒对自身周围的敌人造成一次范围伤害。",
+		"kind": 4.0,
+		"category": "passive",
+		"trigger": {
+			"type": "timer",
+			"value": 1.0
+		},
+		"behavior_nodes": [
+			{
+				"type": "damage_circle",
+				"center": "source",
+				"radius": 110.0,
+				"damage": 8.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "self"
+	},
+	{
+		"id": "piercing_shot",
+		"name": "穿云箭",
+		"description": "自动向最近的敌人发射一枚投射物。",
+		"kind": 0.0,
+		"category": "basic",
+		"cast_mode": "targeted",
+		"damage": 28.0,
+		"cast_range": 185.0,
+		"radius": 18.0,
+		"projectile_speed": 680.0,
+		"attack_speed": 1.0,
+		"behavior_nodes": [
+			{
+				"type": "select_nearest_enemy",
+				"range": 185.0
+			},
+			{
+				"type": "projectile",
+				"center": "target",
+				"radius": 18.0,
+				"damage": 28.0,
+				"speed": 680.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "arrow_storm",
+		"name": "箭雨突袭",
+		"description": "向指定位置发射一枚范围投射物，对沿途敌人造成伤害。",
+		"kind": 3.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 11.0,
+		"damage": 140.0,
+		"cast_range": 210.0,
+		"radius": 52.0,
+		"projectile_speed": 620.0,
+		"behavior_nodes": [
+			{
+				"type": "projectile",
+				"center": "cast",
+				"radius": 52.0,
+				"damage": 140.0,
+				"speed": 620.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"energy_cost": 30.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "hunting_ground",
+		"name": "狩猎领域",
+		"description": "在指定位置创建一片持续造成伤害的狩猎区域。",
+		"kind": 2.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 18.0,
+		"damage_per_second": 36.0,
+		"cast_range": 240.0,
+		"radius": 175.0,
+		"duration": 6.0,
+		"behavior_nodes": [
+			{
+				"type": "ground_damage_zone",
+				"center": "cast",
+				"radius": 175.0,
+				"damage_per_second": 36.0,
+				"duration": 6.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"energy_cost": 45.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "flame_mantle",
+		"name": "烈焰披风",
+		"description": "立即释放，5秒内在自身周围生成随英雄移动的持续伤害区域。",
+		"kind": 2.0,
+		"category": "active",
+		"cast_mode": "direct",
+		"cooldown": 15.0,
+		"damage_per_second": 38.0,
+		"radius": 135.0,
+		"duration": 5.0,
+		"behavior_nodes": [
+			{
+				"type": "attached_damage_zone",
+				"attach_to": "source",
+				"radius": 135.0,
+				"damage_per_second": 38.0,
+				"duration": 5.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"energy_cost": 35.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "falcon_standard",
+		"name": "猎鹰战旗",
+		"description": "持续提高附近其他英雄22%的伤害。",
+		"kind": 4.0,
+		"category": "passive",
+		"trigger": {
+			"type": "continuous"
+		},
+		"behavior_nodes": [
+			{
+				"type": "hero_aura",
+				"radius": 230.0,
+				"damage_multiplier": 1.22
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "光环额外提高附近英雄8%伤害",
+				"additional_behavior_nodes": [
+					{
+						"type": "hero_aura",
+						"radius": 230.0,
+						"damage_multiplier": 1.08
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "光环范围提高，额外提高附近英雄10%伤害",
+				"additional_behavior_nodes": [
+					{
+						"type": "hero_aura",
+						"radius": 276.0,
+						"damage_multiplier": 1.1
+					}
+				]
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "self"
+	},
+	{
+		"id": "stone_crush",
+		"name": "岩石重击",
+		"description": "自动锁定最近的敌人，对目标周围造成一次圆形范围伤害。",
+		"kind": 0.0,
+		"category": "basic",
+		"cast_mode": "targeted",
+		"damage": 58.0,
+		"cast_range": 105.0,
+		"radius": 68.0,
+		"attack_speed": 0.72,
+		"behavior_nodes": [
+			{
+				"type": "select_nearest_enemy",
+				"range": 105.0
+			},
+			{
+				"type": "damage_circle",
+				"center": "target",
+				"radius": 68.0,
+				"damage": 58.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "earth_breaker",
+		"name": "裂地重击",
+		"description": "在指定位置造成一次高额圆形范围伤害。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 10.0,
+		"damage": 260.0,
+		"cast_range": 135.0,
+		"radius": 120.0,
+		"behavior_nodes": [
+			{
+				"duration": 0.0,
+				"condition": {
+					"op": "always"
+				},
+				"success_actions": [
+					{
+						"name": "damage_circle",
+						"params": {
+							"center": "cast",
+							"radius": 120.0,
+							"damage": 260.0
+						}
+					}
+				],
+				"failure_actions": []
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%，增加额外技能效果",
+				"damage_multiplier": 1.25,
+				"additional_behavior_nodes": [
+					{
+						"type": "damage_circle",
+						"center": "cast",
+						"radius": 78.0,
+						"damage": 143.0
+					}
+				]
+			}
+		],
+		"energy_cost": 30.0,
+		"ai_priority": 100.0,
+		"default_target_type": "ground_at_enemy"
+	},
+	{
+		"id": "seismic_prison",
+		"name": "地震牢笼",
+		"description": "在指定位置创建一片持续造成高额伤害的地面区域。",
+		"kind": 2.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 20.0,
+		"damage_per_second": 82.0,
+		"cast_range": 160.0,
+		"radius": 110.0,
+		"duration": 4.5,
+		"behavior_nodes": [
+			{
+				"type": "ground_damage_zone",
+				"center": "cast",
+				"radius": 110.0,
+				"damage_per_second": 82.0,
+				"duration": 4.5
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "伤害提高25%",
+				"damage_multiplier": 1.25
+			},
+			{
+				"level": 3.0,
+				"description": "伤害再提高25%",
+				"damage_multiplier": 1.25
+			}
+		],
+		"energy_cost": 55.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "stone_renewal",
+		"name": "岩心复苏",
+		"description": "立即清除自身所有主动技能的冷却时间。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "direct",
+		"cooldown": 24.0,
+		"behavior_nodes": [
+			{
+				"type": "clear_active_cooldowns"
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "额外使全队主动技能冷却减少2秒",
+				"additional_behavior_nodes": [
+					{
+						"type": "reduce_active_cooldowns",
+						"seconds": 2.0,
+						"all_heroes": true
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "额外使全队主动技能冷却减少3秒，冷却缩短15%",
+				"cooldown_multiplier": 0.85,
+				"additional_behavior_nodes": [
+					{
+						"type": "reduce_active_cooldowns",
+						"seconds": 3.0,
+						"all_heroes": true
+					}
+				]
+			}
+		],
+		"energy_cost": 60.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "war_memory",
+		"name": "战斗记忆",
+		"description": "每击败200个敌人，使全队英雄的主动技能冷却时间减少1秒。",
+		"kind": 4.0,
+		"category": "passive",
+		"trigger": {
+			"type": "kill_count",
+			"value": 200.0
+		},
+		"behavior_nodes": [
+			{
+				"type": "reduce_active_cooldowns",
+				"seconds": 1.0,
+				"all_heroes": true
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "触发时额外减少全队0.5秒冷却",
+				"additional_behavior_nodes": [
+					{
+						"type": "reduce_active_cooldowns",
+						"seconds": 0.5,
+						"all_heroes": true
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "触发时再额外减少全队1秒冷却",
+				"additional_behavior_nodes": [
+					{
+						"type": "reduce_active_cooldowns",
+						"seconds": 1.0,
+						"all_heroes": true
+					}
+				]
+			}
+		],
+		"ai_priority": 0.0,
+		"default_target_type": "self"
+	},
+	{
+		"id": "10001",
+		"name": "燃烧光环",
+		"description": "立即对自身周围的敌人造成一次范围伤害。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "direct",
+		"cooldown": 8.0,
+		"damage": 10.0,
+		"damage_per_second": 10.0,
+		"cast_range": 160.0,
+		"radius": 120.0,
+		"duration": 5.0,
+		"projectile_speed": 0.0,
+		"attack_speed": 1.0,
+		"trigger": {
+			"type": "continuous",
+			"value": 1.0
+		},
+		"stat_modifiers": {
+
+		},
+		"behavior_nodes": [
+			{
+				"type": "damage_circle",
+				"center": "source",
+				"radius": 100.0,
+				"damage": 100.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [],
+		"energy_cost": 25.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "rallying_challenge",
+		"name": "挑战怒吼",
+		"description": "立即嘲讽自身周围的怪物，使其在5秒内优先攻击自己。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "direct",
+		"cooldown": 14.0,
+		"radius": 160.0,
+		"duration": 5.0,
+		"behavior_nodes": [
+			{
+				"type": "taunt_self",
+				"radius": 160.0,
+				"duration": 5.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "嘲讽范围提升至190",
+				"additional_behavior_nodes": [
+					{
+						"type": "taunt_self",
+						"radius": 190.0,
+						"duration": 5.0
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "额外延长2秒嘲讽",
+				"additional_behavior_nodes": [
+					{
+						"type": "taunt_self",
+						"radius": 190.0,
+						"duration": 7.0
+					}
+				]
+			}
+		],
+		"energy_cost": 35.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "redirecting_banner",
+		"name": "引敌战旗",
+		"description": "选择一名其他英雄，嘲讽其周围的怪物，使其在5秒内优先攻击该英雄。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 18.0,
+		"cast_range": 260.0,
+		"radius": 170.0,
+		"duration": 5.0,
+		"behavior_nodes": [
+			{
+				"type": "taunt_selected_hero",
+				"hero_pick_radius": 56.0,
+				"radius": 170.0,
+				"duration": 5.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "嘲讽范围提升至200",
+				"additional_behavior_nodes": [
+					{
+						"type": "taunt_selected_hero",
+						"hero_pick_radius": 56.0,
+						"radius": 200.0,
+						"duration": 5.0
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "冷却缩短15%",
+				"cooldown_multiplier": 0.85
+			}
+		],
+		"energy_cost": 45.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	},
+	{
+		"id": "grounding_roar",
+		"name": "镇空怒吼",
+		"description": "移除指定范围内怪物的飞行状态，使其落地并改用地面寻路。",
+		"kind": 1.0,
+		"category": "active",
+		"cast_mode": "targeted",
+		"cooldown": 12.0,
+		"cast_range": 170.0,
+		"radius": 150.0,
+		"behavior_nodes": [
+			{
+				"type": "remove_flying",
+				"center": "cast",
+				"radius": 150.0
+			}
+		],
+		"max_level": 3.0,
+		"level_upgrades": [
+			{
+				"level": 2.0,
+				"description": "落地范围提升至185",
+				"additional_behavior_nodes": [
+					{
+						"type": "remove_flying",
+						"center": "cast",
+						"radius": 185.0
+					}
+				]
+			},
+			{
+				"level": 3.0,
+				"description": "冷却缩短20%",
+				"cooldown_multiplier": 0.8
+			}
+		],
+		"energy_cost": 30.0,
+		"ai_priority": 0.0,
+		"default_target_type": "current_enemy"
+	}
+]

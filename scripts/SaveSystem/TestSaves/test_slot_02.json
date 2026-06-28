@@ -1,0 +1,204 @@
+{
+	"schema_version": 1,
+	"slot_id": "test_slot_02",
+	"display_name": "测试存档 02 - 重装遗物流",
+	"created_at_unix": 1780675200,
+	"updated_at_unix": 1780678800,
+	"campaign": {
+		"level_id": "survival_01",
+		"cleared_levels": ["survival_01"],
+		"failed_levels": []
+	},
+	"player": {
+		"profile": {
+			"gold": 360,
+			"account_level": 4
+		},
+		"heroes": [
+			{
+				"instance_id": "hero_tieshan_01",
+				"hero_type_id": "003",
+				"level": 3,
+				"experience": 420,
+				"attributes": {
+					"health": 92.0,
+					"attack_damage": 55.0,
+					"attack_range": 95.0,
+					"attack_speed": 0.72,
+					"move_speed": 135.0
+				},
+				"equipment": {
+					"weapon": {
+						"id": "stonebreaker_maul",
+						"equipment_id": "stonebreaker_maul",
+						"instance_id": "stonebreaker_maul_test_001",
+						"name": "裂石战锤",
+						"slot": "weapon",
+						"category": "钝器",
+						"tier": 3,
+						"flat_modifiers": {"attack_damage": 16.0},
+						"multiplier_modifiers": {"attack_speed": 0.92}
+					},
+					"armor": {
+						"id": "vanguard_plate",
+						"equipment_id": "vanguard_plate",
+						"instance_id": "vanguard_plate_test_001",
+						"name": "先锋板甲",
+						"slot": "armor",
+						"category": "重甲",
+						"tier": 2,
+						"flat_modifiers": {"health": 60.0},
+						"multiplier_modifiers": {"attack_damage": 1.04}
+					},
+					"jewelry": {}
+				},
+				"skills": [
+					{"skill_id": "stone_crush", "level": 3, "unlocked": true, "metadata": {}},
+					{"skill_id": "earth_breaker", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "seismic_prison", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "stone_renewal", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "grounding_roar", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "war_memory", "level": 2, "unlocked": true, "metadata": {}}
+				],
+				"metadata": {}
+			},
+			{
+				"instance_id": "hero_rensheng_02",
+				"hero_type_id": "001",
+				"level": 2,
+				"experience": 260,
+				"attributes": {
+					"health": 64.0,
+					"attack_damage": 14.0,
+					"attack_range": 125.0,
+					"attack_speed": 1.58,
+					"move_speed": 172.0
+				},
+				"equipment": {
+					"weapon": {
+						"id": "stormcaller_halberd",
+						"equipment_id": "stormcaller_halberd",
+						"instance_id": "stormcaller_halberd_test_001",
+						"name": "唤雷长戟",
+						"slot": "weapon",
+						"category": "长柄",
+						"tier": 4,
+						"flat_modifiers": {"attack_damage": 24.0, "attack_range": 28.0},
+						"multiplier_modifiers": {"attack_damage": 1.18}
+					},
+					"armor": {},
+					"jewelry": {
+						"id": "phoenix_seal",
+						"equipment_id": "phoenix_seal",
+						"instance_id": "phoenix_seal_test_001",
+						"name": "凤纹印玺",
+						"slot": "jewelry",
+						"category": "印玺",
+						"tier": 3,
+						"flat_modifiers": {"attack_damage": 10.0, "health": 48.0},
+						"multiplier_modifiers": {"attack_speed": 1.08}
+					}
+				},
+				"skills": [
+					{"skill_id": "shield_sweep", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "iron_tempest", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "molten_bulwark", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "rapid_volley", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "rallying_challenge", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "burning_guard", "level": 2, "unlocked": true, "metadata": {}}
+				],
+				"metadata": {}
+			},
+			{
+				"instance_id": "hero_hanshe_02",
+				"hero_type_id": "002",
+				"level": 2,
+				"experience": 210,
+				"attributes": {
+					"health": 36.0,
+					"attack_damage": 24.0,
+					"attack_range": 180.0,
+					"attack_speed": 1.08,
+					"move_speed": 194.0
+				},
+				"equipment": {
+					"weapon": {
+						"id": "falcon_bow",
+						"equipment_id": "falcon_bow",
+						"instance_id": "falcon_bow_test_001",
+						"name": "隼羽弓",
+						"slot": "weapon",
+						"category": "弓弩",
+						"tier": 2,
+						"flat_modifiers": {"attack_range": 18.0},
+						"multiplier_modifiers": {"attack_damage": 1.12}
+					},
+					"armor": {},
+					"jewelry": {}
+				},
+				"skills": [
+					{"skill_id": "piercing_shot", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "arrow_storm", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "hunting_ground", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "flame_mantle", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "redirecting_banner", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "falcon_standard", "level": 1, "unlocked": true, "metadata": {}}
+				],
+				"metadata": {}
+			}
+		],
+		"inventory": {
+			"columns": 8,
+			"rows": 7,
+			"equipment": [
+				{
+					"slot_index": 5,
+					"id": "ancient_guard",
+					"equipment_id": "ancient_guard",
+					"instance_id": "ancient_guard_bag_001",
+					"name": "古卫护心甲",
+					"slot": "armor",
+					"category": "护甲",
+					"tier": 4,
+					"quantity": 1,
+					"flat_modifiers": {"health": 120.0},
+					"multiplier_modifiers": {"attack_damage": 1.08},
+					"attributes": {
+						"flat_modifiers": {"health": 120.0},
+						"multiplier_modifiers": {"attack_damage": 1.08}
+					},
+					"metadata": {}
+				},
+				{
+					"slot_index": 9,
+					"id": "copper_ring",
+					"equipment_id": "copper_ring",
+					"instance_id": "copper_ring_bag_002",
+					"name": "赤铜指环",
+					"slot": "jewelry",
+					"category": "戒指",
+					"tier": 1,
+					"quantity": 1,
+					"flat_modifiers": {"attack_damage": 2.0, "health": 12.0},
+					"multiplier_modifiers": {},
+					"attributes": {
+						"flat_modifiers": {"attack_damage": 2.0, "health": 12.0},
+						"multiplier_modifiers": {}
+					},
+					"metadata": {}
+				}
+			]
+		},
+		"global_effects": [
+			{"effect_id": "opening_banner", "stacks": 1, "state": {}, "metadata": {}},
+			{"effect_id": "martyr_flame", "stacks": 1, "state": {}, "metadata": {}},
+			{"effect_id": "field_medic_core", "stacks": 1, "state": {}, "metadata": {}},
+			{"effect_id": "expanding_pack", "stacks": 1, "state": {}, "metadata": {}}
+		],
+		"extensions": {
+			"notes": "用于测试多英雄、多装备、多遗物和背包扩容。"
+		}
+	},
+	"run_state": {},
+	"extensions": {}
+}

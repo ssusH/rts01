@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bl8wj2sspv815"
+path="res://.godot/imported/gpu_agent_step.glsl-d5584a38454760c78dd86cee425c1b66.res"
+
+[deps]
+
+source_file="res://scripts/PathfindingSystem/shaders/gpu_agent_step.glsl"
+dest_files=["res://.godot/imported/gpu_agent_step.glsl-d5584a38454760c78dd86cee425c1b66.res"]
+
+[params]
+

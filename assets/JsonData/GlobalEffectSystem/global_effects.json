@@ -1,0 +1,218 @@
+[
+	{
+		"id": "opening_banner",
+		"name": "战启军旗",
+		"relic_name": "战启军旗",
+		"description": "战斗开始前，全体英雄获得攻击和生命加成。",
+		"selectable": true,
+		"on_activate": [
+			{
+				"type": "add_hero_stat_modifier",
+				"target": "all_heroes",
+				"modifiers": {
+					"attack_damage_flat": 10.0,
+					"health_flat": 60.0
+				}
+			}
+		]
+	},
+	{
+		"id": "spoils_contract",
+		"name": "战利契约",
+		"relic_name": "战利契约",
+		"description": "每击杀2000只怪物，在击杀位置获得1件装备。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "monster_killed",
+				"threshold": 2000,
+				"key": "kills",
+				"actions": [
+					{
+						"type": "grant_equipment",
+						"position": "event"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "martyr_flame",
+		"name": "殉爆余烬",
+		"relic_name": "殉爆余烬",
+		"description": "我方英雄死亡时，对周围敌人造成伤害。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "hero_died",
+				"actions": [
+					{
+						"type": "queue_damage_effect",
+						"position": "hero",
+						"radius": 170.0,
+						"damage": 240.0
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "skill_forge_marks",
+		"name": "技能锻痕",
+		"relic_name": "技能锻痕",
+		"description": "角色每提升1级技能等级，获得5点攻击力加成。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "skill_upgraded",
+				"actions": [
+					{
+						"type": "add_hero_stat_modifier",
+						"target": "event_hero",
+						"modifiers": {
+							"attack_damage_flat": 5.0
+						}
+					},
+					{
+						"type": "floating_text",
+						"text": "遗物：攻击 +5"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "field_medic_core",
+		"name": "战地医核",
+		"relic_name": "战地医核",
+		"description": "我方英雄死亡时，治疗仍在战斗中的所有英雄。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "hero_died",
+				"actions": [
+					{
+						"type": "heal_all_heroes",
+						"amount": 90.0
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "veteran_drill",
+		"name": "老兵操典",
+		"relic_name": "老兵操典",
+		"description": "小队每提升1级，全体英雄攻击速度提高4%。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "squad_level_changed",
+				"actions": [
+					{
+						"type": "add_hero_stat_modifier",
+						"target": "all_heroes",
+						"modifiers": {
+							"attack_speed_multiplier": 1.04
+						}
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "scavenger_map",
+		"name": "拾荒者地图",
+		"relic_name": "拾荒者地图",
+		"description": "每击杀500只怪物，额外获得30点小队经验。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "monster_killed",
+				"threshold": 500,
+				"key": "kills",
+				"actions": [
+					{
+						"type": "add_squad_experience",
+						"amount": 30
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "chronometer_core",
+		"name": "计时核心",
+		"relic_name": "计时核心",
+		"description": "任意英雄技能升级后，全体英雄主动技能冷却缩短1.5秒。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "skill_upgraded",
+				"actions": [
+					{
+						"type": "reduce_active_cooldowns",
+						"all_heroes": true,
+						"seconds": 1.5
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "expanding_pack",
+		"name": "扩容背包",
+		"relic_name": "扩容背包",
+		"description": "战斗开始前，背包容量增加1行。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "battle_start",
+				"once": true,
+				"actions": [
+					{
+						"type": "upgrade_inventory_capacity",
+						"additional_rows": 1
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "sealed_standard_seed",
+		"name": "封存旗匣",
+		"relic_name": "封存旗匣",
+		"description": "战斗中累计击杀1500只怪物后，获得新的遗物“展开军旗”。",
+		"selectable": true,
+		"triggers": [
+			{
+				"type": "monster_killed",
+				"threshold": 1500,
+				"key": "kills",
+				"once": true,
+				"actions": [
+					{
+						"type": "grant_global_effect",
+						"effect_id": "unfurled_standard"
+					}
+				]
+			}
+		]
+	},
+	{
+		"id": "unfurled_standard",
+		"name": "展开军旗",
+		"relic_name": "展开军旗",
+		"description": "战斗过程中获得后立即生效，全体英雄攻击力提高15点。",
+		"selectable": false,
+		"on_activate": [
+			{
+				"type": "add_hero_stat_modifier",
+				"target": "all_heroes",
+				"modifiers": {
+					"attack_damage_flat": 15.0
+				}
+			}
+		]
+	}
+]

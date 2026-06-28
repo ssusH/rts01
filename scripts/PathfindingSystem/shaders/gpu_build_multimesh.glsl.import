@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://cqy7kvtjhvvox"
+path="res://.godot/imported/gpu_build_multimesh.glsl-726cacddf743c115b0271e6210da16d5.res"
+
+[deps]
+
+source_file="res://scripts/PathfindingSystem/shaders/gpu_build_multimesh.glsl"
+dest_files=["res://.godot/imported/gpu_build_multimesh.glsl-726cacddf743c115b0271e6210da16d5.res"]
+
+[params]
+

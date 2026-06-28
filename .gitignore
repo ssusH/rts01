@@ -1,0 +1,22 @@
+# Godot 4+ generated cache
+.godot/
+
+# Export/build output
+/android/
+/builds/
+/exports/
+
+# Local scratch data
+/tmp/
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Editor and tool temporary files
+*.tmp
+*.bak
+*.autosave
+*.log
+~$*
+*.inspect.ndjson

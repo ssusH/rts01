@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://c6i25uldube7g"
+path="res://.godot/imported/gpu_combat_step.glsl-6169e05c53e7a1d1bf2714f09445f52c.res"
+
+[deps]
+
+source_file="res://scripts/PathfindingSystem/shaders/gpu_combat_step.glsl"
+dest_files=["res://.godot/imported/gpu_combat_step.glsl-6169e05c53e7a1d1bf2714f09445f52c.res"]
+
+[params]
+

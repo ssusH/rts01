@@ -1,0 +1,180 @@
+{
+	"tileset": {
+		"tile_set_path": "res://assets/MapTile/map.tres",
+		"custom_data_layer": "瓦片类型"
+	},
+	"tile_types": [
+		{
+			"id": 1.0,
+			"layer": "base",
+			"tiletype": "草地",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": [],
+			"legacy_id": "empty"
+		},
+		{
+			"id": 2.0,
+			"layer": "base",
+			"tiletype": "水面",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 8.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 3.0,
+			"layer": "obstacle",
+			"tiletype": "阻挡",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": [],
+			"legacy_id": "blocked"
+		},
+		{
+			"id": 4.0,
+			"layer": "ground",
+			"tiletype": "草地阻挡",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": true,
+			"health": 45.0,
+			"on_enter": [],
+			"on_exit": [],
+			"legacy_id": "destructible_block"
+		},
+		{
+			"id": 5.0,
+			"layer": "ground",
+			"tiletype": "草地装饰",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 6.0,
+			"layer": "ground",
+			"tiletype": "地面石块",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 7.0,
+			"layer": "base",
+			"tiletype": "深水",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 10.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 8.0,
+			"layer": "base",
+			"tiletype": "泥地",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.35,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": [],
+			"legacy_id": "slow"
+		},
+		{
+			"id": 9.0,
+			"layer": "obstacle",
+			"tiletype": "泥地阻挡",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 10.0,
+			"layer": "ground",
+			"tiletype": "水面石块",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 11.0,
+			"layer": "base",
+			"tiletype": "水面石地",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 12.0,
+			"layer": "base",
+			"tiletype": "茂密草地",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.1,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 13.0,
+			"layer": "base",
+			"tiletype": "水面石块",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": true,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		},
+		{
+			"id": 14.0,
+			"layer": "ground",
+			"tiletype": "水面石地",
+			"tilesetpath": "res://assets/MapTile/map.tres",
+			"navigation_cost": 1.0,
+			"blocks_navigation": false,
+			"destructible": false,
+			"health": 0.0,
+			"on_enter": [],
+			"on_exit": []
+		}
+	]
+}

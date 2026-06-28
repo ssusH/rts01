@@ -1,0 +1,421 @@
+[
+	{
+		"core": {
+			"cell": [
+				58.0,
+				48.0
+			],
+			"health": 1600.0
+		},
+		"duration_seconds": 60.0,
+		"hero_ids": [
+			"001",
+			"002",
+			"003",
+			"004",
+			"005"
+		],
+		"id": "survival_01",
+		"map_paths": [
+			"res://assets/JsonData/MapSystem/maps/草地溪流战场.tscn"
+		],
+		"monster_ids": [
+			"scout",
+			"bruiser",
+			"crusher",
+			"sky_raider"
+		],
+		"name": "关卡 01：阻挡地形",
+		"squad_upgrade": {
+			"base_required_experience": 200.0,
+			"required_experience_growth": 100.0
+		},
+		"waves": [
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 420.0,
+				"id": "1",
+				"loop_count": 20.0,
+				"loop_interval": 3.0,
+				"monster_id": "scout",
+				"spawn_cell": [
+					8.0,
+					14.0
+				],
+				"spawn_interval": 0.2,
+				"spawn_mode": "burst",
+				"start_time": 0.5
+			},
+			{
+				"burst_distribution": "rectangle",
+				"enemy_count": 16.0,
+				"id": "2",
+				"loop_count": 14.0,
+				"loop_interval": 5.0,
+				"monster_id": "bruiser",
+				"spawn_cell": [
+					10.0,
+					50.0
+				],
+				"spawn_interval": 0.45,
+				"spawn_mode": "interval",
+				"start_time": 5.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 6.0,
+				"id": "3",
+				"loop_count": 9.0,
+				"loop_interval": 8.5,
+				"monster_id": "crusher",
+				"spawn_cell": [
+					13.0,
+					32.0
+				],
+				"spawn_interval": 0.85,
+				"spawn_mode": "interval",
+				"start_time": 10.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 12.0,
+				"id": "4",
+				"loop_count": 10.0,
+				"loop_interval": 6.5,
+				"monster_id": "sky_raider",
+				"spawn_cell": [
+					8.0,
+					34.0
+				],
+				"spawn_interval": 0.55,
+				"spawn_mode": "interval",
+				"start_time": 2.0
+			}
+		]
+	},
+	{
+		"core": {
+			"cell": [
+				58.0,
+				48.0
+			],
+			"health": 1600.0
+		},
+		"duration_seconds": 60.0,
+		"hero_ids": [
+			"001",
+			"002",
+			"003",
+			"004",
+			"005"
+		],
+		"id": "survival_02",
+		"map_paths": [
+			"res://assets/JsonData/MapSystem/maps/草地溪流战场.tscn"
+		],
+		"monster_ids": [
+			"scout",
+			"bruiser",
+			"crusher",
+			"sky_raider"
+		],
+		"name": "关卡 02：可破坏阻挡",
+		"squad_upgrade": {
+			"base_required_experience": 200.0,
+			"required_experience_growth": 100.0
+		},
+		"waves": [
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 420.0,
+				"id": "1",
+				"loop_count": 20.0,
+				"loop_interval": 3.0,
+				"monster_id": "scout",
+				"spawn_cell": [
+					8.0,
+					14.0
+				],
+				"spawn_interval": 0.2,
+				"spawn_mode": "burst",
+				"start_time": 0.5
+			},
+			{
+				"burst_distribution": "rectangle",
+				"enemy_count": 16.0,
+				"id": "2",
+				"loop_count": 14.0,
+				"loop_interval": 5.0,
+				"monster_id": "bruiser",
+				"spawn_cell": [
+					10.0,
+					50.0
+				],
+				"spawn_interval": 0.45,
+				"spawn_mode": "interval",
+				"start_time": 5.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 6.0,
+				"id": "3",
+				"loop_count": 9.0,
+				"loop_interval": 8.5,
+				"monster_id": "crusher",
+				"spawn_cell": [
+					13.0,
+					32.0
+				],
+				"spawn_interval": 0.85,
+				"spawn_mode": "interval",
+				"start_time": 10.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 12.0,
+				"id": "4",
+				"loop_count": 10.0,
+				"loop_interval": 6.5,
+				"monster_id": "sky_raider",
+				"spawn_cell": [
+					8.0,
+					34.0
+				],
+				"spawn_interval": 0.55,
+				"spawn_mode": "interval",
+				"start_time": 2.0
+			}
+		]
+	},
+	{
+		"core": {
+			"cell": [
+				58.0,
+				48.0
+			],
+			"health": 1600.0
+		},
+		"duration_seconds": 60.0,
+		"hero_ids": [
+			"001",
+			"002",
+			"003",
+			"004",
+			"005"
+		],
+		"id": "survival_03",
+		"map_paths": [
+			"res://assets/JsonData/MapSystem/maps/草地溪流战场.tscn"
+		],
+		"monster_ids": [
+			"scout",
+			"bruiser",
+			"crusher",
+			"sky_raider"
+		],
+		"name": "关卡 03：减速地形",
+		"squad_upgrade": {
+			"base_required_experience": 200.0,
+			"required_experience_growth": 100.0
+		},
+		"waves": [
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 420.0,
+				"id": "1",
+				"loop_count": 20.0,
+				"loop_interval": 3.0,
+				"monster_id": "scout",
+				"spawn_cell": [
+					8.0,
+					14.0
+				],
+				"spawn_interval": 0.2,
+				"spawn_mode": "burst",
+				"start_time": 0.5
+			},
+			{
+				"burst_distribution": "rectangle",
+				"enemy_count": 16.0,
+				"id": "2",
+				"loop_count": 14.0,
+				"loop_interval": 5.0,
+				"monster_id": "bruiser",
+				"spawn_cell": [
+					10.0,
+					50.0
+				],
+				"spawn_interval": 0.45,
+				"spawn_mode": "interval",
+				"start_time": 5.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 6.0,
+				"id": "3",
+				"loop_count": 9.0,
+				"loop_interval": 8.5,
+				"monster_id": "crusher",
+				"spawn_cell": [
+					13.0,
+					32.0
+				],
+				"spawn_interval": 0.85,
+				"spawn_mode": "interval",
+				"start_time": 10.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 12.0,
+				"id": "4",
+				"loop_count": 10.0,
+				"loop_interval": 6.5,
+				"monster_id": "sky_raider",
+				"spawn_cell": [
+					8.0,
+					34.0
+				],
+				"spawn_interval": 0.55,
+				"spawn_mode": "interval",
+				"start_time": 2.0
+			}
+		]
+	},
+	{
+		"core": {
+			"cell": [
+				58.0,
+				48.0
+			],
+			"health": 1600.0
+		},
+		"duration_seconds": 60.0,
+		"hero_ids": [
+			"001",
+			"002",
+			"003",
+			"004",
+			"005"
+		],
+		"id": "survival_04",
+		"map_paths": [
+			"res://assets/JsonData/MapSystem/maps/草地溪流战场.tscn"
+		],
+		"monster_ids": [
+			"scout",
+			"bruiser",
+			"crusher",
+			"sky_raider"
+		],
+		"name": "关卡 04：混合地形",
+		"squad_upgrade": {
+			"base_required_experience": 200.0,
+			"required_experience_growth": 100.0
+		},
+		"waves": [
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 420.0,
+				"id": "1",
+				"loop_count": 20.0,
+				"loop_interval": 3.0,
+				"monster_id": "scout",
+				"spawn_cell": [
+					8.0,
+					14.0
+				],
+				"spawn_interval": 0.2,
+				"spawn_mode": "burst",
+				"start_time": 0.5
+			},
+			{
+				"burst_distribution": "rectangle",
+				"enemy_count": 16.0,
+				"id": "2",
+				"loop_count": 14.0,
+				"loop_interval": 5.0,
+				"monster_id": "bruiser",
+				"spawn_cell": [
+					10.0,
+					50.0
+				],
+				"spawn_interval": 0.45,
+				"spawn_mode": "interval",
+				"start_time": 5.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 6.0,
+				"id": "3",
+				"loop_count": 9.0,
+				"loop_interval": 8.5,
+				"monster_id": "crusher",
+				"spawn_cell": [
+					13.0,
+					32.0
+				],
+				"spawn_interval": 0.85,
+				"spawn_mode": "interval",
+				"start_time": 10.0
+			},
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 12.0,
+				"id": "4",
+				"loop_count": 10.0,
+				"loop_interval": 6.5,
+				"monster_id": "sky_raider",
+				"spawn_cell": [
+					8.0,
+					34.0
+				],
+				"spawn_interval": 0.55,
+				"spawn_mode": "interval",
+				"start_time": 2.0
+			}
+		]
+	},
+	{
+		"core": {
+			"cell": [
+				58.0,
+				48.0
+			],
+			"health": 1200.0
+		},
+		"duration_seconds": 120.0,
+		"hero_ids": [
+			"001",
+			"002"
+		],
+		"id": "001",
+		"map_paths": [
+			"res://assets/JsonData/MapSystem/maps/草地溪流战场2.tscn"
+		],
+		"monster_ids": [
+			"crusher"
+		],
+		"name": "草地溪流关卡2",
+		"squad_upgrade": {
+			"base_required_experience": 100.0,
+			"required_experience_growth": 60.0
+		},
+		"waves": [
+			{
+				"burst_distribution": "circle",
+				"enemy_count": 1.0,
+				"id": "1",
+				"loop_count": 1.0,
+				"loop_interval": 5.0,
+				"monster_id": "crusher",
+				"spawn_cell": [
+					8.0,
+					20.0
+				],
+				"spawn_interval": 0.2,
+				"spawn_mode": "burst",
+				"start_time": 0.0
+			}
+		]
+	}
+]

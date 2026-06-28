@@ -1,0 +1,148 @@
+{
+	"schema_version": 1,
+	"slot_id": "test_slot_01",
+	"display_name": "测试存档 01 - 均衡小队",
+	"created_at_unix": 1780675200,
+	"updated_at_unix": 1780675200,
+	"campaign": {
+		"level_id": "survival_01",
+		"cleared_levels": [],
+		"failed_levels": []
+	},
+	"player": {
+		"profile": {
+			"gold": 120,
+			"account_level": 2
+		},
+		"heroes": [
+			{
+				"instance_id": "hero_rensheng_01",
+				"hero_type_id": "001",
+				"level": 2,
+				"experience": 180,
+				"attributes": {
+					"health": 58.0,
+					"attack_damage": 12.0,
+					"attack_range": 125.0,
+					"attack_speed": 1.5,
+					"move_speed": 170.0
+				},
+				"equipment": {
+					"weapon": {
+						"id": "training_saber",
+						"equipment_id": "training_saber",
+						"instance_id": "training_saber_test_001",
+						"name": "练锋短刀",
+						"slot": "weapon",
+						"category": "刀剑",
+						"tier": 1,
+						"flat_modifiers": {
+							"attack_damage": 4.0
+						},
+						"multiplier_modifiers": {}
+					},
+					"armor": {},
+					"jewelry": {}
+				},
+				"skills": [
+					{"skill_id": "shield_sweep", "level": 2, "unlocked": true, "metadata": {}},
+					{"skill_id": "iron_tempest", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "molten_bulwark", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "rapid_volley", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "rallying_challenge", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "burning_guard", "level": 1, "unlocked": true, "metadata": {}}
+				],
+				"metadata": {}
+			},
+			{
+				"instance_id": "hero_hanshe_01",
+				"hero_type_id": "002",
+				"level": 1,
+				"experience": 40,
+				"attributes": {
+					"health": 30.0,
+					"attack_damage": 20.0,
+					"attack_range": 170.0,
+					"attack_speed": 1.0,
+					"move_speed": 190.0
+				},
+				"equipment": {
+					"weapon": {},
+					"armor": {},
+					"jewelry": {
+						"id": "copper_ring",
+						"equipment_id": "copper_ring",
+						"instance_id": "copper_ring_test_001",
+						"name": "赤铜指环",
+						"slot": "jewelry",
+						"category": "戒指",
+						"tier": 1,
+						"flat_modifiers": {
+							"attack_damage": 2.0,
+							"health": 12.0
+						},
+						"multiplier_modifiers": {}
+					}
+				},
+				"skills": [
+					{"skill_id": "piercing_shot", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "arrow_storm", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "hunting_ground", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "flame_mantle", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "redirecting_banner", "level": 1, "unlocked": true, "metadata": {}},
+					{"skill_id": "falcon_standard", "level": 1, "unlocked": true, "metadata": {}}
+				],
+				"metadata": {}
+			}
+		],
+		"inventory": {
+			"columns": 8,
+			"rows": 6,
+			"equipment": [
+				{
+					"slot_index": 0,
+					"id": "guard_leather",
+					"equipment_id": "guard_leather",
+					"instance_id": "guard_leather_bag_001",
+					"name": "守卫皮甲",
+					"slot": "armor",
+					"category": "轻甲",
+					"tier": 1,
+					"quantity": 1,
+					"flat_modifiers": {"health": 24.0},
+					"multiplier_modifiers": {},
+					"attributes": {
+						"flat_modifiers": {"health": 24.0},
+						"multiplier_modifiers": {}
+					},
+					"metadata": {}
+				},
+				{
+					"slot_index": 3,
+					"id": "jade_amulet",
+					"equipment_id": "jade_amulet",
+					"instance_id": "jade_amulet_bag_001",
+					"name": "青玉护符",
+					"slot": "jewelry",
+					"category": "护符",
+					"tier": 2,
+					"quantity": 1,
+					"flat_modifiers": {"health": 35.0},
+					"multiplier_modifiers": {"attack_speed": 1.06},
+					"attributes": {
+						"flat_modifiers": {"health": 35.0},
+						"multiplier_modifiers": {"attack_speed": 1.06}
+					},
+					"metadata": {}
+				}
+			]
+		},
+		"global_effects": [
+			{"effect_id": "opening_banner", "stacks": 1, "state": {}, "metadata": {}},
+			{"effect_id": "spoils_contract", "stacks": 1, "state": {}, "metadata": {}}
+		],
+		"extensions": {}
+	},
+	"run_state": {},
+	"extensions": {}
+}
